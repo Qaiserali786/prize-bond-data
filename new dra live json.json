@@ -11,8 +11,8 @@
         "pdfAssetPath": "assets/pdfs/25000-10-12-2026.pdf"
       },
       "40000 Premium Prize Bond": {
-        "firstPrizes": ["000000"],
-        "secondPrizes": ["000000", "000000", "000000"],
+        "firstPrizes": ["835661"],
+        "secondPrizes": ["005059", "205066", "733425"],
         "thirdPrizes": ["000000", "000000", "000000", "000000", "000000"],
         "firstPrizeMoney": 80000000,
         "secondPrizeMoney": 30000000,

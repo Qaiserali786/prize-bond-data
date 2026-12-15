@@ -1,13 +1,13 @@
 [
   {
     "shopName": "XYZ Bond Shop (example - hidden)",
-    "dealerName": "Muhammad Khan",
-    "city": "Karachi",
+    "dealerName": "Qaiser Ali",
+    "city": "Multan",
     "phone": "03211234567",
-    "address": "Shop 5, Saddar Market, Karachi",
+    "address": "Shop No.5, Haram Gate, Multan",
     "note": "All denominations available. Visit our shop in person.",
     "whatsapp": "923211234567",
-    "denoms": ["200", "750"],
+    "denoms": ["100", "200","750", "1500"],
     "images": [],
     "postedAt": "2026-12-15T09:00:00",
     "active": true

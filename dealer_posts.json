@@ -1,0 +1,28 @@
+[
+  {
+    "shopName": "TEST POST - Delete me",
+    "dealerName": "Ali Ahmed",
+    "city": "Lahore",
+    "phone": "03001234567",
+    "address": "Shop 12, Main Bazaar, Lahore",
+    "note": "Fresh stock of 750 and 1500 available at our shop.",
+    "whatsapp": "923001234567",
+    "denoms": ["100", "750", "1500"],
+    "images": [],
+    "postedAt": "2026-12-16T10:00:00",
+    "active": true
+  },
+  {
+    "shopName": "XYZ Bond Shop (example - hidden)",
+    "dealerName": "Muhammad Khan",
+    "city": "Karachi",
+    "phone": "03211234567",
+    "address": "Shop 5, Saddar Market, Karachi",
+    "note": "All denominations available. Visit our shop in person.",
+    "whatsapp": "923211234567",
+    "denoms": ["200", "750"],
+    "images": [],
+    "postedAt": "2026-12-15T09:00:00",
+    "active": false
+  }
+]

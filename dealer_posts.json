@@ -16,23 +16,5 @@
     "images": [],
     "postedAt": "2026-12-15T09:00:00",
     "active": true
-  },
-  {
-    "shopName": "Qaiser Ali",
-    "dealerName": "Qaiser Prize Bond",
-    "city": "Multan",
-    "phone": "030012345678",
-    "address": "Ghanta Ghar Chaok Multan",
-    "note": "All denomination as State bank of Pakistan Allowed Available in Serial.",
-    "whatsapp": "03047747587",
-    "denoms": [
-      "100",
-      "200",
-      "750",
-      "1500"
-    ],
-    "images": [],
-    "postedAt": "2026-12-16T18:57:35",
-    "active": true
   }
 ]
